@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T14:19:59.454Z",
+  "generatedAt": "2026-11-23T14:08:15.210Z",
   "source": "NCBI E-utilities PubMed and PubMed Central searches",
   "note": "Searches combine tool-specific identifiers with modality terms to reduce unrelated full-text matches.",
   "tools": [
@@ -18,16 +18,16 @@
       },
       "counts": {
         "pubmedTitleAbstract": 46,
-        "pmcFullTextRecords": 74,
-        "pmcMappedPmids": 72,
-        "pmcWithoutPmid": 2,
-        "combinedUniquePmids": 99,
-        "displayedArticles": 99
+        "pmcFullTextRecords": 81,
+        "pmcMappedPmids": 78,
+        "pmcWithoutPmid": 3,
+        "combinedUniquePmids": 103,
+        "displayedArticles": 103
       },
       "years": [
         {
           "year": "2026",
-          "count": 20,
+          "count": 22,
           "articles": [
             {
               "pmid": "42188702",
@@ -79,7 +79,7 @@
             },
             {
               "pmid": "42777735",
-              "pmcid": null,
+              "pmcid": "PMC13786116",
               "title": "CT image-based evaluation of phantom-derived DLP-to-effective dose conversion factors for adult abdomen-pelvis CT",
               "journal": "Journal of radiological protection : official journal of the Society for Radiological Protection",
               "pubdate": "2026 Oct 13",
@@ -94,10 +94,11 @@
               "nciTeamAuthored": true,
               "doi": "10.1088/1361-6498/aeabab",
               "sources": [
-                "PubMed title/abstract"
+                "PubMed title/abstract",
+                "PMC full text"
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42777735/",
-              "pmcUrl": null
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786116/"
             },
             {
               "pmid": "41988721",
@@ -122,6 +123,30 @@
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41988721/",
               "pmcUrl": null
+            },
+            {
+              "pmid": "43059133",
+              "pmcid": "PMC13785776",
+              "title": "Development of a slice-specific ct dose library with interpolation methods for organ dosimetry in MIRDct",
+              "journal": "Journal of applied clinical medical physics",
+              "pubdate": "2026 Dec",
+              "publicationDate": "2026-12-01",
+              "year": "2026",
+              "authors": [
+                "Baggett JM",
+                "Dinwiddie LE",
+                "Dawson RJ",
+                "Ramos JCO",
+                "Kayal G",
+                "Carter LM"
+              ],
+              "nciTeamAuthored": false,
+              "doi": "10.1002/acm2.70914",
+              "sources": [
+                "PMC full text"
+              ],
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43059133/",
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13785776/"
             },
             {
               "pmid": "42842975",
@@ -216,6 +241,29 @@
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42525526/",
               "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13421005/"
+            },
+            {
+              "pmid": "42907269",
+              "pmcid": "PMC13784383",
+              "title": "Full-Cohort Organ Dose Assessment from Low-Dose CT Lung Cancer Screening in the National Lung Screening Trial",
+              "journal": "Academic radiology",
+              "pubdate": "2026 Oct 21",
+              "publicationDate": "2026-10-21",
+              "year": "2026",
+              "authors": [
+                "Lee C",
+                "Moroz B",
+                "Hwang EJ",
+                "Hong HS",
+                "Yoon SH"
+              ],
+              "nciTeamAuthored": true,
+              "doi": "10.1016/j.acra.2026.09.063",
+              "sources": [
+                "PMC full text"
+              ],
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42907269/",
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784383/"
             },
             {
               "pmid": "42828710",
@@ -1370,7 +1418,7 @@
             },
             {
               "pmid": "36206721",
-              "pmcid": null,
+              "pmcid": "PMC13778726",
               "title": "CT organ dose calculator size adaptive for pediatric and adult patients",
               "journal": "Biomedical physics & engineering express",
               "pubdate": "2022 Oct 19",
@@ -1384,10 +1432,11 @@
               "nciTeamAuthored": true,
               "doi": "10.1088/2057-1976/ac9845",
               "sources": [
-                "PubMed title/abstract"
+                "PubMed title/abstract",
+                "PMC full text"
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/36206721/",
-              "pmcUrl": null
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778726/"
             },
             {
               "pmid": "36699908",
@@ -1765,8 +1814,31 @@
         },
         {
           "year": "2020",
-          "count": 4,
+          "count": 5,
           "articles": [
+            {
+              "pmid": "33444276",
+              "pmcid": "PMC13784381",
+              "title": "Adult patient-specific CT organ dose estimations using automated segmentations and Monte Carlo simulations",
+              "journal": "Biomedical physics & engineering express",
+              "pubdate": "2020 Jun 12",
+              "publicationDate": "2020-06-12",
+              "year": "2020",
+              "authors": [
+                "Lee C",
+                "Liu J",
+                "Griffin K",
+                "Folio L",
+                "Summers RM"
+              ],
+              "nciTeamAuthored": true,
+              "doi": "10.1088/2057-1976/ab98e6",
+              "sources": [
+                "PMC full text"
+              ],
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33444276/",
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784381/"
+            },
             {
               "pmid": "32967352",
               "pmcid": "PMC7554984",
@@ -2090,7 +2162,7 @@
         },
         {
           "year": "2018",
-          "count": 3,
+          "count": 4,
           "articles": [
             {
               "pmid": "28981878",
@@ -2112,6 +2184,30 @@
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/28981878/",
               "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5927330/"
+            },
+            {
+              "pmid": "30463760",
+              "pmcid": "PMC13786117",
+              "title": "Disparities in Radiation Burden from Trauma Evaluation at Pediatric Versus Nonpediatric Institutions",
+              "journal": "The Journal of surgical research",
+              "pubdate": "2018 Dec",
+              "publicationDate": "2018-12-01",
+              "year": "2018",
+              "authors": [
+                "Lodwick DL",
+                "Cooper JN",
+                "Gonzalez DO",
+                "Lawrence AE",
+                "Lee C",
+                "Krishnamurthy R"
+              ],
+              "nciTeamAuthored": true,
+              "doi": "10.1016/j.jss.2018.04.024",
+              "sources": [
+                "PMC full text"
+              ],
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30463760/",
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786117/"
             },
             {
               "pmid": "29547058",
@@ -3082,8 +3178,8 @@
       },
       "counts": {
         "pubmedTitleAbstract": 32,
-        "pmcFullTextRecords": 68,
-        "pmcMappedPmids": 68,
+        "pmcFullTextRecords": 69,
+        "pmcMappedPmids": 69,
         "pmcWithoutPmid": 0,
         "combinedUniquePmids": 49,
         "displayedArticles": 49
@@ -3600,7 +3696,7 @@
             },
             {
               "pmid": "26910030",
-              "pmcid": null,
+              "pmcid": "PMC13784382",
               "title": "Secondary Neutron Doses to Pediatric Patients During Intracranial Proton Therapy: Monte Carlo Simulation of the Neutron Energy Spectrum and its Organ Doses",
               "journal": "Health physics",
               "pubdate": "2016 Apr",
@@ -3617,10 +3713,11 @@
               "nciTeamAuthored": true,
               "doi": "10.1097/HP.0000000000000461",
               "sources": [
-                "PubMed title/abstract"
+                "PubMed title/abstract",
+                "PMC full text"
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/26910030/",
-              "pmcUrl": null
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784382/"
             },
             {
               "pmid": "27798478",
