@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T14:08:15.210Z",
+  "generatedAt": "2026-11-30T14:08:46.541Z",
   "source": "NCBI E-utilities PubMed and PubMed Central searches",
   "note": "Searches combine tool-specific identifiers with modality terms to reduce unrelated full-text matches.",
   "tools": [
@@ -18,16 +18,16 @@
       },
       "counts": {
         "pubmedTitleAbstract": 46,
-        "pmcFullTextRecords": 81,
-        "pmcMappedPmids": 78,
-        "pmcWithoutPmid": 3,
-        "combinedUniquePmids": 103,
-        "displayedArticles": 103
+        "pmcFullTextRecords": 78,
+        "pmcMappedPmids": 76,
+        "pmcWithoutPmid": 2,
+        "combinedUniquePmids": 100,
+        "displayedArticles": 100
       },
       "years": [
         {
           "year": "2026",
-          "count": 22,
+          "count": 21,
           "articles": [
             {
               "pmid": "42188702",
@@ -247,8 +247,8 @@
               "pmcid": "PMC13784383",
               "title": "Full-Cohort Organ Dose Assessment from Low-Dose CT Lung Cancer Screening in the National Lung Screening Trial",
               "journal": "Academic radiology",
-              "pubdate": "2026 Oct 21",
-              "publicationDate": "2026-10-21",
+              "pubdate": "2026 Dec",
+              "publicationDate": "2026-12-01",
               "year": "2026",
               "authors": [
                 "Lee C",
@@ -356,29 +356,6 @@
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42315308/",
               "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544246/"
-            },
-            {
-              "pmid": "42346038",
-              "pmcid": "PMC13298471",
-              "title": "Optimising Patient Safety During the Use of Intraoperative Imaging for the Surgical Management of Facial Fractures: A Pilot Study",
-              "journal": "Craniomaxillofacial trauma & reconstruction",
-              "pubdate": "2026 May 25",
-              "publicationDate": "2026-05-25",
-              "year": "2026",
-              "authors": [
-                "Garcia N",
-                "Badawy M",
-                "DiPasquale J",
-                "Maciburko S",
-                "Seifman M"
-              ],
-              "nciTeamAuthored": false,
-              "doi": "10.3390/cmtr19020026",
-              "sources": [
-                "PMC full text"
-              ],
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42346038/",
-              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13298471/"
             },
             {
               "pmid": "41396419",
@@ -545,7 +522,7 @@
         },
         {
           "year": "2025",
-          "count": 17,
+          "count": 15,
           "articles": [
             {
               "pmid": "39169901",
@@ -591,27 +568,6 @@
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40815377/",
               "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12602571/"
-            },
-            {
-              "pmid": "40746519",
-              "pmcid": "PMC12308564",
-              "title": "Advances in radiation protection related to pediatric chest computed tomography examinations",
-              "journal": "World journal of radiology",
-              "pubdate": "2025 Jul 28",
-              "publicationDate": "2025-07-28",
-              "year": "2025",
-              "authors": [
-                "Sun QT",
-                "Fan YH",
-                "Liang BH"
-              ],
-              "nciTeamAuthored": false,
-              "doi": "10.4329/wjr.v17.i7.107486",
-              "sources": [
-                "PMC full text"
-              ],
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40746519/",
-              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12308564/"
             },
             {
               "pmid": "39999748",
@@ -910,30 +866,6 @@
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40184229/",
               "pmcUrl": null
-            },
-            {
-              "pmid": "40777691",
-              "pmcid": "PMC12329613",
-              "title": "Usefulness of a New Effective Dose Conversion Factor Using Size-Specific Dose Estimate (SSDE) in Abdominopelvic Region",
-              "journal": "Cureus",
-              "pubdate": "2025 Jul",
-              "publicationDate": "2025-07-08",
-              "year": "2025",
-              "authors": [
-                "Takanashi M",
-                "Katada Y",
-                "Kuroda I",
-                "Hoshina M",
-                "Matsushita M",
-                "Masuda K"
-              ],
-              "nciTeamAuthored": false,
-              "doi": "10.7759/cureus.87499",
-              "sources": [
-                "PMC full text"
-              ],
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40777691/",
-              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12329613/"
             }
           ]
         },
@@ -1086,7 +1018,7 @@
             },
             {
               "pmid": "39926146",
-              "pmcid": "PMC11801094",
+              "pmcid": null,
               "title": "Evaluating the Utilization of the National Cancer Institute Computed Tomography Program for Calculating Size-specific Dose Estimate and Effective Dose in Computed Tomography in Thai Pediatric Patients",
               "journal": "Journal of medical physics",
               "pubdate": "2024 Oct-Dec",
@@ -1101,11 +1033,10 @@
               "nciTeamAuthored": false,
               "doi": "10.4103/jmp.jmp_49_24",
               "sources": [
-                "PubMed title/abstract",
-                "PMC full text"
+                "PubMed title/abstract"
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39926146/",
-              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11801094/"
+              "pmcUrl": null
             },
             {
               "pmid": "38635846",
@@ -1699,7 +1630,7 @@
             },
             {
               "pmid": "33690180",
-              "pmcid": null,
+              "pmcid": "PMC13789476",
               "title": "Dose quantities for measurement and comparison of doses to individual patients in computed tomography (CT)",
               "journal": "Journal of radiological protection : official journal of the Society for Radiological Protection",
               "pubdate": "2021 Nov 3",
@@ -1713,10 +1644,11 @@
               "nciTeamAuthored": true,
               "doi": "10.1088/1361-6498/abecf5",
               "sources": [
-                "PubMed title/abstract"
+                "PubMed title/abstract",
+                "PMC full text"
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33690180/",
-              "pmcUrl": null
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13789476/"
             },
             {
               "pmid": "34096826",
@@ -2457,7 +2389,7 @@
           "articles": [
             {
               "pmid": "26609995",
-              "pmcid": null,
+              "pmcid": "PMC13813011",
               "title": "NCICT: a computational solution to estimate organ doses for pediatric and adult patients undergoing CT scans",
               "journal": "Journal of radiological protection : official journal of the Society for Radiological Protection",
               "pubdate": "2015 Dec",
@@ -2473,10 +2405,11 @@
               "nciTeamAuthored": true,
               "doi": "10.1088/0952-4746/35/4/891",
               "sources": [
-                "PubMed title/abstract"
+                "PubMed title/abstract",
+                "PMC full text"
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/26609995/",
-              "pmcUrl": null
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13813011/"
             }
           ]
         }
@@ -2497,16 +2430,16 @@
       },
       "counts": {
         "pubmedTitleAbstract": 11,
-        "pmcFullTextRecords": 11,
-        "pmcMappedPmids": 11,
+        "pmcFullTextRecords": 10,
+        "pmcMappedPmids": 10,
         "pmcWithoutPmid": 0,
-        "combinedUniquePmids": 18,
-        "displayedArticles": 18
+        "combinedUniquePmids": 17,
+        "displayedArticles": 17
       },
       "years": [
         {
           "year": "2026",
-          "count": 6,
+          "count": 5,
           "articles": [
             {
               "pmid": "41706156",
@@ -2577,29 +2510,6 @@
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42774609/",
               "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13594430/"
-            },
-            {
-              "pmid": "42346038",
-              "pmcid": "PMC13298471",
-              "title": "Optimising Patient Safety During the Use of Intraoperative Imaging for the Surgical Management of Facial Fractures: A Pilot Study",
-              "journal": "Craniomaxillofacial trauma & reconstruction",
-              "pubdate": "2026 May 25",
-              "publicationDate": "2026-05-25",
-              "year": "2026",
-              "authors": [
-                "Garcia N",
-                "Badawy M",
-                "DiPasquale J",
-                "Maciburko S",
-                "Seifman M"
-              ],
-              "nciTeamAuthored": false,
-              "doi": "10.3390/cmtr19020026",
-              "sources": [
-                "PMC full text"
-              ],
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42346038/",
-              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13298471/"
             },
             {
               "pmid": "40756629",
@@ -2971,8 +2881,8 @@
       },
       "counts": {
         "pubmedTitleAbstract": 2,
-        "pmcFullTextRecords": 6,
-        "pmcMappedPmids": 6,
+        "pmcFullTextRecords": 7,
+        "pmcMappedPmids": 7,
         "pmcWithoutPmid": 0,
         "combinedUniquePmids": 7,
         "displayedArticles": 7
@@ -3139,7 +3049,7 @@
           "articles": [
             {
               "pmid": "33444241",
-              "pmcid": null,
+              "pmcid": "PMC13811236",
               "title": "NCINM: organ dose calculator for patients undergoing nuclear medicine procedures",
               "journal": "Biomedical physics & engineering express",
               "pubdate": "2020 Jul 20",
@@ -3154,10 +3064,11 @@
               "nciTeamAuthored": true,
               "doi": "10.1088/2057-1976/aba41e",
               "sources": [
-                "PubMed title/abstract"
+                "PubMed title/abstract",
+                "PMC full text"
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33444241/",
-              "pmcUrl": null
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811236/"
             }
           ]
         }
