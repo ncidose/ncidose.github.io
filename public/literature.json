@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:08:46.541Z",
+  "generatedAt": "2026-12-07T14:08:21.645Z",
   "source": "NCBI E-utilities PubMed and PubMed Central searches",
   "note": "Searches combine tool-specific identifiers with modality terms to reduce unrelated full-text matches.",
   "tools": [
@@ -18,16 +18,16 @@
       },
       "counts": {
         "pubmedTitleAbstract": 46,
-        "pmcFullTextRecords": 78,
-        "pmcMappedPmids": 76,
+        "pmcFullTextRecords": 82,
+        "pmcMappedPmids": 80,
         "pmcWithoutPmid": 2,
-        "combinedUniquePmids": 100,
-        "displayedArticles": 100
+        "combinedUniquePmids": 103,
+        "displayedArticles": 103
       },
       "years": [
         {
           "year": "2026",
-          "count": 21,
+          "count": 22,
           "articles": [
             {
               "pmid": "42188702",
@@ -358,6 +358,29 @@
               "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544246/"
             },
             {
+              "pmid": "42346038",
+              "pmcid": "PMC13298471",
+              "title": "Optimising Patient Safety During the Use of Intraoperative Imaging for the Surgical Management of Facial Fractures: A Pilot Study",
+              "journal": "Craniomaxillofacial trauma & reconstruction",
+              "pubdate": "2026 May 25",
+              "publicationDate": "2026-05-25",
+              "year": "2026",
+              "authors": [
+                "Garcia N",
+                "Badawy M",
+                "DiPasquale J",
+                "Maciburko S",
+                "Seifman M"
+              ],
+              "nciTeamAuthored": false,
+              "doi": "10.3390/cmtr19020026",
+              "sources": [
+                "PMC full text"
+              ],
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42346038/",
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13298471/"
+            },
+            {
               "pmid": "41396419",
               "pmcid": "PMC12950018",
               "title": "Optimizing lens and organ dose evaluation in head CT examinations using monte carlo simulation: influence of gantry tilt and scan range",
@@ -522,7 +545,7 @@
         },
         {
           "year": "2025",
-          "count": 15,
+          "count": 17,
           "articles": [
             {
               "pmid": "39169901",
@@ -568,6 +591,27 @@
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40815377/",
               "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12602571/"
+            },
+            {
+              "pmid": "40746519",
+              "pmcid": "PMC12308564",
+              "title": "Advances in radiation protection related to pediatric chest computed tomography examinations",
+              "journal": "World journal of radiology",
+              "pubdate": "2025 Jul 28",
+              "publicationDate": "2025-07-28",
+              "year": "2025",
+              "authors": [
+                "Sun QT",
+                "Fan YH",
+                "Liang BH"
+              ],
+              "nciTeamAuthored": false,
+              "doi": "10.4329/wjr.v17.i7.107486",
+              "sources": [
+                "PMC full text"
+              ],
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40746519/",
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12308564/"
             },
             {
               "pmid": "39999748",
@@ -866,6 +910,30 @@
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40184229/",
               "pmcUrl": null
+            },
+            {
+              "pmid": "40777691",
+              "pmcid": "PMC12329613",
+              "title": "Usefulness of a New Effective Dose Conversion Factor Using Size-Specific Dose Estimate (SSDE) in Abdominopelvic Region",
+              "journal": "Cureus",
+              "pubdate": "2025 Jul",
+              "publicationDate": "2025-07-08",
+              "year": "2025",
+              "authors": [
+                "Takanashi M",
+                "Katada Y",
+                "Kuroda I",
+                "Hoshina M",
+                "Matsushita M",
+                "Masuda K"
+              ],
+              "nciTeamAuthored": false,
+              "doi": "10.7759/cureus.87499",
+              "sources": [
+                "PMC full text"
+              ],
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40777691/",
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12329613/"
             }
           ]
         },
@@ -1018,7 +1086,7 @@
             },
             {
               "pmid": "39926146",
-              "pmcid": null,
+              "pmcid": "PMC11801094",
               "title": "Evaluating the Utilization of the National Cancer Institute Computed Tomography Program for Calculating Size-specific Dose Estimate and Effective Dose in Computed Tomography in Thai Pediatric Patients",
               "journal": "Journal of medical physics",
               "pubdate": "2024 Oct-Dec",
@@ -1033,10 +1101,11 @@
               "nciTeamAuthored": false,
               "doi": "10.4103/jmp.jmp_49_24",
               "sources": [
-                "PubMed title/abstract"
+                "PubMed title/abstract",
+                "PMC full text"
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39926146/",
-              "pmcUrl": null
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11801094/"
             },
             {
               "pmid": "38635846",
@@ -2430,16 +2499,16 @@
       },
       "counts": {
         "pubmedTitleAbstract": 11,
-        "pmcFullTextRecords": 10,
-        "pmcMappedPmids": 10,
+        "pmcFullTextRecords": 11,
+        "pmcMappedPmids": 11,
         "pmcWithoutPmid": 0,
-        "combinedUniquePmids": 17,
-        "displayedArticles": 17
+        "combinedUniquePmids": 18,
+        "displayedArticles": 18
       },
       "years": [
         {
           "year": "2026",
-          "count": 5,
+          "count": 6,
           "articles": [
             {
               "pmid": "41706156",
@@ -2510,6 +2579,29 @@
               ],
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42774609/",
               "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13594430/"
+            },
+            {
+              "pmid": "42346038",
+              "pmcid": "PMC13298471",
+              "title": "Optimising Patient Safety During the Use of Intraoperative Imaging for the Surgical Management of Facial Fractures: A Pilot Study",
+              "journal": "Craniomaxillofacial trauma & reconstruction",
+              "pubdate": "2026 May 25",
+              "publicationDate": "2026-05-25",
+              "year": "2026",
+              "authors": [
+                "Garcia N",
+                "Badawy M",
+                "DiPasquale J",
+                "Maciburko S",
+                "Seifman M"
+              ],
+              "nciTeamAuthored": false,
+              "doi": "10.3390/cmtr19020026",
+              "sources": [
+                "PMC full text"
+              ],
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42346038/",
+              "pmcUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13298471/"
             },
             {
               "pmid": "40756629",
